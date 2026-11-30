@@ -1341,9 +1341,9 @@
 
     function getPhotoPath(cat, filename, isThumb = true) {
       if (cat === 'wedding') {
-        return isThumb ? `thumbs/sadi/${filename}` : `SADI  PHOTI/${filename}`;
+        return `thumbs/sadi/${filename}`;
       } else {
-        return isThumb ? `thumbs/root/${filename}` : `${filename}`;
+        return `thumbs/root/${filename}`;
       }
     }
 
