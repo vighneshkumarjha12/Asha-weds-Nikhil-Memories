@@ -1,0 +1,10 @@
+# Ignore raw high-resolution camera originals and huge zips (exceeds GitHub 100MB limit & 1GB repository quota)
+DSC_*.JPG
+SADI  PHOTI/
+*.zip
+
+# Ignore system / temp files
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
